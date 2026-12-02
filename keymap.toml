@@ -4,19 +4,34 @@ run  = "shell --block -- nvim %s"
 desc = "Open with Neovim"
 
 [[mgr.prepend_keymap]]
+on   = "<Enter>"
+run  = "enter"
+desc = "Enter the child directory"
+
+[[mgr.prepend_keymap]]
+on   = "O"
+run  = "open"
+desc = "Open with system default app"
+
+[[mgr.prepend_keymap]]
+on   = "<S-Enter>"
+run  = "open"
+desc = "Open with system default app"
+
+[[mgr.prepend_keymap]]
 on   = "F"
 run  = "search --via=fd --args='--type d'"
-desc = "Search folders with fd"
+desc = "Find folders"
 
 [[mgr.prepend_keymap]]
 on   = [ "g", "s" ]
 run  = "search --via=fd --args='--hidden --no-ignore'"
-desc = "Search files by name (include hidden & ignored)"
+desc = "Find files (include hidden & ignored)"
 
 [[mgr.prepend_keymap]]
 on   = [ "g", "S" ]
 run  = "search --via=rg --args='--hidden --no-ignore'"
-desc = "Search files by content (include hidden & ignored)"
+desc = "Grep files (include hidden & ignored)"
 
 [[mgr.prepend_keymap]]
 on   = [ "g", "C" ]
