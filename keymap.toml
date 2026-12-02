@@ -1,0 +1,39 @@
+[[mgr.prepend_keymap]]
+on   = "o"
+run  = "shell --block -- nvim %s"
+desc = "Open with Neovim"
+
+[[mgr.prepend_keymap]]
+on   = "F"
+run  = "search --via=fd --args='--type d'"
+desc = "Search folders with fd"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "C" ]
+run  = "cd C:/"
+desc = "Go to C drive"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "D" ]
+run  = "cd D:/"
+desc = "Go to D drive"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "E" ]
+run  = "cd E:/"
+desc = "Go to E drive"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "F" ]
+run  = "cd F:/"
+desc = "Go to F drive"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "L" ]
+run  = "cd ~/AppData/Local"
+desc = "Go to localappdata"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "A" ]
+run  = "cd ~/AppData/Roaming"
+desc = "Go to appdata"
