@@ -1,4 +1,11 @@
+[mgr]
+ratio = [2, 5, 3]
+
 [open]
 prepend_rules = [
   { url = "*", use = [ "open", "edit", "reveal" ] },
 ]
+
+[preview]
+max_width  = 1200
+max_height = 1200

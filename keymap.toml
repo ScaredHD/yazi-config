@@ -54,11 +54,11 @@ run  = "cd F:/"
 desc = "Go to F drive"
 
 [[mgr.prepend_keymap]]
-on   = [ "g", "L" ]
+on   = [ "g", "l" ]
 run  = "cd ~/AppData/Local"
 desc = "Go to localappdata"
 
 [[mgr.prepend_keymap]]
-on   = [ "g", "A" ]
+on   = [ "g", "a" ]
 run  = "cd ~/AppData/Roaming"
 desc = "Go to appdata"
