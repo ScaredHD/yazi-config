@@ -9,6 +9,16 @@ run  = "search --via=fd --args='--type d'"
 desc = "Search folders with fd"
 
 [[mgr.prepend_keymap]]
+on   = [ "g", "s" ]
+run  = "search --via=fd --args='--hidden --no-ignore'"
+desc = "Search files by name (include hidden & ignored)"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "S" ]
+run  = "search --via=rg --args='--hidden --no-ignore'"
+desc = "Search files by content (include hidden & ignored)"
+
+[[mgr.prepend_keymap]]
 on   = [ "g", "C" ]
 run  = "cd C:/"
 desc = "Go to C drive"
