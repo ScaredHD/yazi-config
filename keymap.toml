@@ -14,11 +14,6 @@ run  = "open"
 desc = "Open with system default app"
 
 [[mgr.prepend_keymap]]
-on   = "<S-Enter>"
-run  = "open"
-desc = "Open with system default app"
-
-[[mgr.prepend_keymap]]
 on   = "F"
 run  = "search --via=fd --args='--type d'"
 desc = "Find folders"
@@ -62,3 +57,8 @@ desc = "Go to localappdata"
 on   = [ "g", "a" ]
 run  = "cd ~/AppData/Roaming"
 desc = "Go to appdata"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "r" ]
+run  = "shell --orphan -- explorer ."
+desc = "Open current directory in Explorer"
