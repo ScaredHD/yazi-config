@@ -1,5 +1,5 @@
 [mgr]
-ratio = [2, 5, 3]
+ratio = [1, 3, 4]
 
 [open]
 prepend_rules = [
@@ -9,3 +9,8 @@ prepend_rules = [
 [preview]
 max_width  = 1200
 max_height = 1200
+
+[opener]
+open = [
+  { run = "explorer %s1", orphan = true, desc = "Open", for = "windows" },
+]
