@@ -7,8 +7,8 @@ prepend_rules = [
 ]
 
 [preview]
-max_width  = 1200
-max_height = 1200
+max_width  = 3840
+max_height = 2160
 
 [opener]
 open = [
