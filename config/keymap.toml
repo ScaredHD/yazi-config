@@ -67,3 +67,13 @@ desc = "Go to appdata"
 on   = [ "g", "r" ]
 run  = "shell --orphan -- explorer ."
 desc = "Open current directory in Explorer"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "c" ]
+run  = "copy path --separator=unix"
+desc = "Copy the file path (unix separator)"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "d" ]
+run  = "copy dirpath --separator=unix"
+desc = "Copy the directory path (unix separator)"
